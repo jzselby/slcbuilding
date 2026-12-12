@@ -1,6 +1,6 @@
-# New SLC commercial permits and planning applications: Nov 26 – Dec 10, 2026
+# New SLC commercial permits and planning applications: Nov 27 – Dec 11, 2026
 
-**10 new record(s).**
+**12 new record(s).**
 
 ## All new records
 
@@ -8,43 +8,50 @@
 
 | Record | Date | Address | Scope | Job value | Status |
 |---|---|---|---|---|---|
-| [BLD2026-10064](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26HIS&capID2=00000&capID3=10055&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 836 E 800 S, 3, Salt Lake City UT 84102-3602 | Interior TI of existing previously unoccupied space for new ramen restaurant |  | Prescreen |
-| [BLD2026-10065](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26HIS&capID2=00000&capID3=10056&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 1635 S 5070 W, B, Salt Lake City UT 84104-0000 | Demo existing 6" concrete slab and build back a heated and insulated floor system for new freezer to be built. This is the foundation portion of the main project to build the freezer on top of this new floor system. We will be building 15, 495 sf of freezer this phase, and 12,64 sf of freezer to be built at a later date, TBD. |  |  |
+| [BLD2026-10078](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26HIS&capID2=00000&capID3=10071&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 1 S MAIN ST, Salt Lake City UT 84103-1909 | PLEASE UPLOAD DOCUMENTS INTO PROJECT DOX FOR REVIEW//Zions Floors 2-4, 18 |  | Need Info |
+| [BLD2026-10090](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26HIS&capID2=00000&capID3=10081&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 650 S MAIN ST, Te, Salt Lake City UT 84101-2750 | ***EXPEDITED***Tenant Fit-Out of Level 6 & 7 |  | Prescreen |
 
-### Building: Commercial Electrical (1)
+### Building: Commercial Electrical (2)
 
 | Record | Date | Address | Scope | Job value | Status |
 |---|---|---|---|---|---|
-| [BLD2026-10042](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BEL&capID2=00000&capID3=02033&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 35 E 100 S, 807, Salt Lake City UT 84111-1955 | PER BUILDING CODE PLAN REVIEW REQUIRED PLEASE UPLOAD PLANS INTO PROJECT DOXS/// Install 1 Recessed Can and Moved 1 Outlet |  | Need Info |
+| [BLD2026-10074](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BEL&capID2=00000&capID3=02041&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 322 N 2200 W, REAR, Salt Lake City UT 84116-0000 | 63000 square foot TI addition to existing facility |  | Inspections |
+| [BLD2026-10095](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BEL&capID2=00000&capID3=02047&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 821 N 6550 W, Salt Lake City UT 84116- | Added TI going into warehouse of Specialized Bike |  | In For Review |
+
+### Building: Commercial Fire Alarm (1)
+
+| Record | Date | Address | Scope | Job value | Status |
+|---|---|---|---|---|---|
+| [BLD2026-10101](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BLV&capID2=00000&capID3=00355&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 863 S 500 W, Salt Lake City UT 84101-2814 | Replace Existing Fire Alarm system with newer, same model panel (like-for-Like) |  |  |
 
 ### Building: Commercial Fire Sprinkler (3)
 
 | Record | Date | Address | Scope | Job value | Status |
 |---|---|---|---|---|---|
-| 26TMP-026903 | 12/10/2026 | 3160 W 500 S, Salt Lake City UT 84104-4443 |  |  |  |
-| [BLD2026-10051](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BFR&capID2=00000&capID3=00418&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 257 E 200 S, 1350, Salt Lake City UT 84111-2048 | TI |  | In For Review |
-| [BLD2026-10052](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BFR&capID2=00000&capID3=00419&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 1400 S FOOTHILL DR, 105, Salt Lake City UT 84108-2300 | TI |  | In For Review |
+| [BLD2026-10081](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BFR&capID2=00000&capID3=00420&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 821 N 6550 W, Salt Lake City UT 84116- | Small tenant finish in the NWQ 6 building |  | In For Review |
+| [BLD2026-10097](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BFR&capID2=00000&capID3=00421&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 525 N 2200 W, Salt Lake City UT 84116-0000 | We will design and install an automatic wet-pipe fire sprinkler system in accordance with NFPA 13 and NFPA 409 standards. The office and support areas will be designed for light hazard occupancy. The hanger area will be designed as a Group I aircraft hangar housing unfueled aircraft per NFPA 409, Systems will be a closed-head water type designed to a density of .17 gpm over 5,000 sq. ft. |  | In For Review |
+| [BLD2026-10102](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BFR&capID2=00000&capID3=00422&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 224 S 200 W, Salt Lake City UT 84101-1801 | add and move sprinklers in remodel area |  |  |
 
 ### Building: Commercial Mechanical (1)
 
 | Record | Date | Address | Scope | Job value | Status |
 |---|---|---|---|---|---|
-| [BLD2026-10045](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BMC&capID2=00000&capID3=01811&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 55 N REDWOOD RD, H, Salt Lake City UT 84116 United States | We have case in Enbridge gas #7161585070 to modify existing gas from 40z to 2PSI in suit H Cafe Plov&Borsch and need permit for this changes. |  | Inspections |
+| [BLD2026-10077](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BMC&capID2=00000&capID3=01819&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 322 N 2200 W, Salt Lake City UT 84116-0000 | Myriad North Expansion installing 3 air handlers and VAVs |  | Inspections |
 
 ### Building: Commercial Plumbing (1)
 
 | Record | Date | Address | Scope | Job value | Status |
 |---|---|---|---|---|---|
-| [BLD2026-10072](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BPB&capID2=00000&capID3=01485&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 4453 W 1730 S, C&D, Salt Lake City UT 84104- | Installing 3 floor sinks, removing shower and installing mop sink, and 1 drinking fountain |  |  |
+| [BLD2026-10075](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BPB&capID2=00000&capID3=01486&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 322 N 2200 W, Salt Lake City UT 84116-0000 | Expansion with underground and aboveground plumbing |  | Inspections |
 
-### Planning: Subdivision and Condominium - Lot Line Adjustment (1)
-
-| Record | Date | Address | Scope | Job value | Status |
-|---|---|---|---|---|---|
-| [PLNSUB2026-01052](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26HIS&capID2=00000&capID3=10063&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 999 S MAIN ST, Salt Lake City UT 84111-4418 |  |  | Pending |
-
-### Planning: Subdivision and Condominium - Preliminary Subdiv (1)
+### Building: Commercial Roofing (1)
 
 | Record | Date | Address | Scope | Job value | Status |
 |---|---|---|---|---|---|
-| [PLNSUB2026-01050](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Planning&TabName=Planning&capID1=26HIS&capID2=00000&capID3=10048&agencyCode=SLCREF&IsToShowInspection=) | 12/10/2026 | 261 N REDWOOD RD, Salt Lake City UT 84116-3164 |  |  | Pending |
+| [BLD2026-10103](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BRF&capID2=00000&capID3=00520&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 2350 W BRIDGER RD, Salt Lake City UT 84104-4247 | Roofing only. Tear off the existing 60 mil TPO and HD cover board down to the insulation; replace wet or damaged insulation in kind; install height-matching insulation at the restored (reframed) areas; install a new 1/2 in. HD cover board and a new 60 mil TPO membrane with flashings, edge metal, and penetrations. The asbestos-containing BUR is not disturbed. |  |  |
+
+### Building: Commericial Demolition (1)
+
+| Record | Date | Address | Scope | Job value | Status |
+|---|---|---|---|---|---|
+| [BLD2026-10091](https://aca-prod.accela.com/SLCREF/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BDM&capID2=00000&capID3=00157&agencyCode=SLCREF&IsToShowInspection=) | 12/11/2026 | 126 S 200 W, Salt Lake City UT 84101-1329 | PLEASE UPLOAD DOCUMENTS INTO PROJECT DOX FOR REVIEW//Demolition of Victorian commercial structure. Removal of all trees and concrete. Removal of 10x145 feet of asphalt parking lot to the north. |  | Prescreen |
